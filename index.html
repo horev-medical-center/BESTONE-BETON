@@ -4,596 +4,497 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="PRO SERVICE — professional xizmatlar, qulay narxlar va tezkor buyurtma.">
-<title>PRO SERVICE — Professional xizmatlar</title>
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<title>BESTONE BETON | Rasmiy sayt</title>
 
 <style>
-:root{
- --bg:#090b10;
- --panel:#11141c;
- --panel2:#171b25;
- --gold:#d9b46b;
- --white:#f7f7f7;
- --muted:#9ba2b1;
- --line:rgba(255,255,255,.09);
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
 }
-*{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{
- background:var(--bg);color:var(--white);
- font-family:'DM Sans',sans-serif;
- overflow-x:hidden;
+
+html {
+    scroll-behavior: smooth;
 }
-a{text-decoration:none;color:inherit}
-button,input,textarea,select{font:inherit}
-button{cursor:pointer}
-.container{width:min(1160px,90%);margin:auto}
-.gold{color:var(--gold)}
-header{
- position:fixed;top:0;left:0;width:100%;z-index:100;
- background:rgba(9,11,16,.82);
- backdrop-filter:blur(18px);
- border-bottom:1px solid var(--line);
+
+body {
+    background: #101010;
+    color: white;
 }
-.nav{
- height:78px;display:flex;align-items:center;
- justify-content:space-between;
+
+header {
+    background: #202020;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    border-bottom: 2px solid #ffb000;
 }
-.logo{font-size:23px;font-weight:800;letter-spacing:-1px}
-.logo span{color:var(--gold)}
-.nav-links{display:flex;gap:30px;align-items:center}
-.nav-links a{font-size:13px;color:#c6cad3;transition:.3s}
-.nav-links a:hover{color:var(--gold)}
-.btn{
- display:inline-flex;align-items:center;justify-content:center;
- gap:9px;padding:14px 23px;border-radius:8px;
- border:1px solid var(--gold);background:var(--gold);
- color:#141414;font-weight:800;font-size:13px;
- transition:.3s;
+
+.logo {
+    color: #ffb000;
+    font-size: 27px;
+    font-weight: bold;
 }
-.btn:hover{transform:translateY(-3px);box-shadow:0 10px 30px #d9b46b35}
-.btn-outline{background:transparent;color:var(--gold)}
-.menu-btn{display:none;background:none;border:0;color:white;font-size:27px}
-.hero{
- min-height:760px;display:flex;align-items:center;
- position:relative;overflow:hidden;padding:130px 0 90px;
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
 }
-.hero:before{
- content:"";position:absolute;width:600px;height:600px;
- border-radius:50%;right:-150px;top:80px;
- background:radial-gradient(circle,#d9b46b1d,transparent 70%);
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
 }
-.hero-grid{
- display:grid;grid-template-columns:1.1fr .9fr;
- gap:60px;align-items:center;position:relative;
+
+nav a:hover {
+    color: #ffb000;
 }
-.eyebrow{
- display:inline-flex;gap:10px;align-items:center;
- color:var(--gold);font-size:12px;letter-spacing:2px;
- text-transform:uppercase;font-weight:700;
- margin-bottom:25px;
+
+/* BOSH SAHIFA RASMI */
+
+.hero {
+    min-height: 570px;
+
+    background:
+    linear-gradient(90deg,rgba(0,0,0,.82),rgba(0,0,0,.2)),
+    url(/photo_2026-12-26_21-23-30.jpg)
+    center/cover no-repeat;
+
+    display: flex;
+    align-items: center;
+    padding: 8%;
 }
-.dot{width:7px;height:7px;background:var(--gold);border-radius:50%}
-h1{
- font-family:Manrope,sans-serif;
- font-size:clamp(43px,6vw,76px);
- line-height:1.09;letter-spacing:-3px;
- margin-bottom:25px;
+
+.hero-content {
+    max-width: 650px;
 }
-.hero p{color:var(--muted);font-size:16px;line-height:1.9;max-width:520px}
-.hero-actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:34px}
-.hero-note{margin-top:35px;color:var(--muted);font-size:12px}
-.visual{position:relative}
-.visual img{
- width:100%;height:440px;object-fit:cover;
- border-radius:18px;border:1px solid var(--line);
- filter:brightness(.78);
+
+.hero h1 {
+    font-size: 58px;
+    color: #ffb000;
+    margin-bottom: 20px;
 }
-.visual-card{
- position:absolute;bottom:25px;left:-35px;
- background:#171b25;padding:22px 26px;
- border:1px solid var(--line);border-radius:12px;
- box-shadow:0 15px 45px #0008;
+
+.hero p {
+    font-size: 22px;
+    line-height: 1.6;
+    margin-bottom: 30px;
 }
-.visual-card strong{font-size:27px;color:var(--gold)}
-.visual-card p{font-size:11px;margin-top:5px}
-.stats{
- border-top:1px solid var(--line);
- border-bottom:1px solid var(--line);
- padding:30px 0;
+
+.btn {
+    display: inline-block;
+    background: #ffb000;
+    color: #111;
+    padding: 15px 30px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: .3s;
 }
-.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
-.stat{text-align:center}
-.stat strong{font-size:30px;color:var(--gold)}
-.stat p{font-size:12px;color:var(--muted);margin-top:5px}
-section{padding:105px 0}
-.section-head{text-align:center;margin-bottom:55px}
-.tag{color:var(--gold);font-size:11px;letter-spacing:3px;font-weight:800}
-.section-head h2{
- font:800 clamp(30px,4vw,46px) Manrope;
- letter-spacing:-1.5px;margin:14px 0;
+
+.btn:hover {
+    background: white;
+    transform: scale(1.04);
 }
-.section-head p{color:var(--muted);font-size:14px;line-height:1.8}
-.services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.service{
- background:var(--panel);border:1px solid var(--line);
- border-radius:13px;padding:30px;transition:.3s;
+
+section {
+    padding: 70px 7%;
 }
-.service:hover{transform:translateY(-7px);border-color:#d9b46b80}
-.service-icon{font-size:30px;margin-bottom:22px}
-.service h3{font-size:19px;margin-bottom:12px}
-.service p{color:var(--muted);font-size:13px;line-height:1.8;min-height:68px}
-.service-bottom{
- border-top:1px solid var(--line);margin-top:23px;padding-top:19px;
- display:flex;justify-content:space-between;align-items:center;
+
+h2 {
+    text-align: center;
+    font-size: 35px;
+    color: #ffb000;
+    margin-bottom: 40px;
 }
-.service-bottom strong{color:var(--gold);font-size:14px}
-.service-bottom a{font-size:12px;color:white}
-.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:65px;align-items:center}
-.about-image img{
- width:100%;height:430px;object-fit:cover;border-radius:15px;
+
+.products,
+.projects,
+.advantages {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(230px,1fr));
+    gap: 25px;
 }
-.about-text h2{font:800 42px Manrope;line-height:1.2;margin:17px 0}
-.about-text>p{color:var(--muted);font-size:14px;line-height:1.9}
-.features{margin-top:27px;display:grid;gap:16px}
-.feature{display:flex;gap:14px;align-items:center;font-size:14px}
-.check{color:var(--gold);font-size:20px}
-.pricing-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.price-card{
- padding:32px;background:var(--panel);border:1px solid var(--line);
- border-radius:14px;position:relative;
+
+.card {
+    background: #303030;
+    padding: 35px 20px;
+    border-radius: 12px;
+    border: 1px solid #555;
+    text-align: center;
+    transition: .3s;
 }
-.price-card.popular{border-color:var(--gold);background:#171711}
-.popular-label{
- position:absolute;right:17px;top:17px;color:var(--gold);
- font-size:10px;letter-spacing:1px;font-weight:800;
+
+.card:hover,
+.project-card:hover {
+    transform: translateY(-7px);
 }
-.price-card h3{font-size:20px;margin-bottom:12px}
-.price-card>p{color:var(--muted);font-size:12px}
-.price{font-size:30px;font-weight:800;margin:23px 0}
-.price small{font-size:12px;color:var(--muted);font-weight:400}
-.price-card ul{list-style:none;display:grid;gap:15px;margin:25px 0}
-.price-card li{font-size:13px;color:#c4c8d0}
-.price-card li:before{content:"✓";color:var(--gold);margin-right:10px}
-.price-card .btn{width:100%}
-.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:25px}
-.step{padding:30px;border-left:1px solid var(--gold)}
-.step-number{font-size:35px;color:var(--gold);font-weight:800}
-.step h3{margin:14px 0 9px}
-.step p{font-size:13px;color:var(--muted);line-height:1.8}
-.testimonial-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.review{background:var(--panel);padding:27px;border:1px solid var(--line);border-radius:13px}
-.stars{color:var(--gold);letter-spacing:3px}
-.review>p{font-size:13px;color:#c1c5ce;line-height:1.9;margin:18px 0}
-.review strong{font-size:13px}
-.review small{display:block;color:var(--muted);margin-top:5px}
-.faq{max-width:800px;margin:auto}
-.faq-item{border-bottom:1px solid var(--line)}
-.faq-question{
- width:100%;display:flex;justify-content:space-between;
- background:none;color:white;border:0;padding:23px 0;
- text-align:left;font-weight:700;font-size:15px;
+
+.card h3 {
+    color: #ffb000;
+    font-size: 28px;
+    margin-bottom: 15px;
 }
-.faq-answer{display:none;color:var(--muted);font-size:13px;line-height:1.8;padding:0 0 22px}
-.faq-item.active .faq-answer{display:block}
-.faq-item.active .plus{color:var(--gold);transform:rotate(45deg)}
-.plus{font-size:23px;transition:.3s}
-.contact-box{
- background:linear-gradient(130deg,#191a1a,#171b25);
- border:1px solid #d9b46b55;border-radius:18px;
- padding:55px;display:grid;grid-template-columns:1fr 1fr;gap:50px;
+
+.card p {
+    color: #eee;
+    line-height: 1.6;
 }
-.contact-info h2{font:800 38px Manrope;line-height:1.2;margin:16px 0}
-.contact-info p{font-size:13px;color:var(--muted);line-height:1.9}
-.contact-details{margin-top:30px;display:grid;gap:15px;font-size:13px}
-.contact-form{display:grid;gap:13px}
-.contact-form input,.contact-form select,.contact-form textarea{
- width:100%;padding:15px;border-radius:7px;
- background:#0c0f16;border:1px solid var(--line);
- color:white;outline:none;
+
+/* LOYIHALARIMIZ */
+
+.project-card {
+    background: #303030;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid #555;
+    transition: .3s;
 }
-.contact-form input:focus,.contact-form textarea:focus{border-color:var(--gold)}
-.contact-form textarea{height:110px;resize:vertical}
-.contact-form select option{background:#11141c}
-.contact-form .btn{width:100%}
-footer{border-top:1px solid var(--line);padding:35px 0}
-.footer-row{display:flex;justify-content:space-between;gap:20px;align-items:center}
-footer p{font-size:12px;color:var(--muted)}
-.socials{display:flex;gap:18px;font-size:12px;color:var(--gold)}
-.toast{
- position:fixed;bottom:25px;right:25px;
- background:var(--gold);color:#111;padding:15px 22px;
- border-radius:8px;font-size:13px;font-weight:700;
- display:none;z-index:300;
+
+.project-card img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    display: block;
 }
-.reveal{opacity:1;transform:translateY(0);transition:.7s}
-.reveal.show{opacity:1;transform:translateY(0)}
-@media(max-width:850px){
- .nav-links{
- display:none;position:absolute;top:78px;left:0;width:100%;
- background:#10131b;padding:25px;flex-direction:column;gap:22px;
- }
- .nav-links.open{display:flex}
- .menu-btn{display:block}
- .nav>.btn{display:none}
- .hero-grid,.about-grid,.contact-box{grid-template-columns:1fr}
- .hero{padding-top:140px}
- .visual{margin:20px 0 0 20px}
- .visual-card{left:-20px}
- .services-grid,.pricing-grid,.testimonial-grid{grid-template-columns:repeat(2,1fr)}
- .contact-box{padding:30px}
+
+.project-card h3 {
+    color: #ffb000;
+    padding: 15px 15px 5px;
 }
-@media(max-width:560px){
- section{padding:75px 0}
- .stats-grid{grid-template-columns:repeat(2,1fr);row-gap:25px}
- .services-grid,.pricing-grid,.testimonial-grid,.steps{grid-template-columns:1fr}
- .hero{min-height:auto}
- .hero p{font-size:14px}
- .visual img{height:300px}
- .about-image img{height:300px}
- .about-text h2{font-size:33px}
- .footer-row{flex-direction:column;text-align:center}
- .contact-info h2{font-size:32px}
+
+.project-card p {
+    color: white;
+    padding: 10px 15px 20px;
+    line-height: 1.5;
+}
+
+/* AFZALLIKLAR */
+
+.advantage {
+    background: #303030;
+    padding: 30px;
+    text-align: center;
+    border-radius: 10px;
+    border: 1px solid #444;
+}
+
+.advantage h3 {
+    color: #ffb000;
+    margin-bottom: 12px;
+}
+
+.about {
+    background: #252525;
+    text-align: center;
+}
+
+.about p {
+    max-width: 800px;
+    margin: auto;
+    font-size: 19px;
+    line-height: 1.8;
+    color: #eee;
+}
+
+/* ALOQA */
+
+.contact {
+    background: #252525;
+    text-align: center;
+}
+
+.contact p {
+    font-size: 20px;
+    margin: 20px;
+}
+
+.phone {
+    color: #ffb000;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.contact .btn {
+    margin-top: 20px;
+}
+
+/* FOOTER */
+
+footer {
+    background: #151515;
+    padding: 25px;
+    text-align: center;
+    color: #ccc;
+    border-top: 2px solid #ffb000;
+    line-height: 1.8;
+}
+
+/* TELEFON UCHUN */
+
+@media(max-width:700px) {
+
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav {
+        justify-content: center;
+    }
+
+    .hero {
+        min-height: 450px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .hero p {
+        font-size: 18px;
+    }
+
+    h2 {
+        font-size: 28px;
+    }
+
+    section {
+        padding: 50px 5%;
+    }
 }
 </style>
 </head>
 
 <body>
 
+<!-- HEADER -->
+
 <header>
- <div class="container nav">
-  <a class="logo" href="#">PRO<span>.</span>SERVICE</a>
-  <nav class="nav-links" id="navLinks">
-   <a href="#home">Bosh sahifa</a>
-   <a href="#services">Xizmatlar</a>
-   <a href="#about">Biz haqimizda</a>
-   <a href="#prices">Narxlar</a>
-   <a href="#contact">Aloqa</a>
-  </nav>
-  <a class="btn" href="#contact">Buyurtma berish ↗</a>
-  <button class="menu-btn" id="menuBtn" aria-label="Menyu">☰</button>
- </div>
+
+    <div class="logo">BESTONE BETON</div>
+
+    <nav>
+        <a href="#home">Bosh sahifa</a>
+        <a href="#products">Mahsulotlar</a>
+        <a href="#projects">Loyihalarimiz</a>
+        <a href="#advantages">Afzalliklar</a>
+        <a href="#about">Biz haqimizda</a>
+        <a href="#contact">Aloqa</a>
+    </nav>
+
 </header>
 
-<main>
-<section class="hero" id="home">
- <div class="container hero-grid">
-  <div>
-   <div class="eyebrow"><span class="dot"></span> SIFATLI XIZMAT — ISHONCHLI HAMKOR</div>
-   <h1>Biznesingiz uchun <span class="gold">professional</span> yechimlar.</h1>
-   <p>Vaqtingizni tejang, sifatli xizmatlardan foydalaning va maqsadingizga tezroq erishing. Siz uchun qulay, ishonchli va zamonaviy xizmatlar.</p>
-   <div class="hero-actions">
-    <a class="btn" href="#contact">Buyurtma berish ↗</a>
-    <a class="btn btn-outline" href="#services">Xizmatlarni ko‘rish</a>
-   </div>
-   <div class="hero-note">✦ Ishonchli xizmat · Qulay narx · Tezkor aloqa</div>
-  </div>
-  <div class="visual">
-   <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=1000" alt="Zamonaviy professional ofis">
-   <div class="visual-card">
-    <strong>24/7</strong>
-    <p>Mijozlar bilan aloqa</p>
-   </div>
-  </div>
- </div>
-</section>
+<!-- BOSH SAHIFA -->
 
-<div class="stats">
- <div class="container stats-grid">
-  <div class="stat"><strong>100+</strong><p>Mamnun mijozlar</p></div>
-  <div class="stat"><strong>50+</strong><p>Bajarilgan loyihalar</p></div>
-  <div class="stat"><strong>3+</strong><p>Yillik tajriba</p></div>
-  <div class="stat"><strong>24/7</strong><p>Tezkor aloqa</p></div>
- </div>
+<div class="hero" id="home">
+
+    <div class="hero-content">
+
+        <h1>BESTONE BETON</h1>
+
+        <p>
+            Sifatli beton. Mustahkam kelajak!
+            Qurilish uchun ishonchli beton mahsulotlari.
+        </p>
+
+        <a href="#contact" class="btn">
+            BUYURTMA BERISH
+        </a>
+
+    </div>
+
 </div>
 
-<section id="services">
- <div class="container">
-  <div class="section-head reveal">
-   <div class="tag">BIZNING XIZMATLAR</div>
-   <h2>Siz uchun eng yaxshi <span class="gold">yechimlar</span></h2>
-   <p>Har bir mijozga alohida yondashuv va sifatli natija.</p>
-  </div>
-  <div class="services-grid">
-   <article class="service reveal">
-    <div class="service-icon">💻</div>
-    <h3>Veb-sayt yaratish</h3>
-    <p>Biznesingiz uchun zamonaviy, tezkor va professional veb-saytlar.</p>
-    <div class="service-bottom"><strong>Kelishilgan narxda</strong><a href="#contact">Buyurtma ↗</a></div>
-   </article>
-   <article class="service reveal">
-    <div class="service-icon">🎨</div>
-    <h3>Dizayn xizmatlari</h3>
-    <p>Brending, logotip va biznesingizga mos kreativ dizaynlar.</p>
-    <div class="service-bottom"><strong>Kelishilgan narxda</strong><a href="#contact">Buyurtma ↗</a></div>
-   </article>
-   <article class="service reveal">
-    <div class="service-icon">📱</div>
-    <h3>SMM xizmatlari</h3>
-    <p>Ijtimoiy tarmoqlarni yuritish va auditoriyangizni kengaytirish.</p>
-    <div class="service-bottom"><strong>Kelishilgan narxda</strong><a href="#contact">Buyurtma ↗</a></div>
-   </article>
-   <article class="service reveal">
-    <div class="service-icon">📸</div>
-    <h3>Foto va video</h3>
-    <p>Mahsulot va biznesingiz uchun sifatli vizual kontent.</p>
-    <div class="service-bottom"><strong>Kelishilgan narxda</strong><a href="#contact">Buyurtma ↗</a></div>
-   </article>
-   <article class="service reveal">
-    <div class="service-icon">📈</div>
-    <h3>Marketing</h3>
-    <p>Mijozlarni jalb qilish va savdoni oshirish strategiyalari.</p>
-    <div class="service-bottom"><strong>Kelishilgan narxda</strong><a href="#contact">Buyurtma ↗</a></div>
-   </article>
-   <article class="service reveal">
-    <div class="service-icon">🤝</div>
-    <h3>Konsultatsiya</h3>
-    <p>Biznesingiz uchun to‘g‘ri yo‘nalish va amaliy tavsiyalar.</p>
-    <div class="service-bottom"><strong>Kelishilgan narxda</strong><a href="#contact">Buyurtma ↗</a></div>
-   </article>
-  </div>
- </div>
-</section>
+<!-- MAHSULOTLAR -->
 
-<section id="about">
- <div class="container about-grid">
-  <div class="about-image reveal">
-   <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=1000" alt="Birgalikda ishlayotgan professional jamoa">
-  </div>
-  <div class="about-text reveal">
-   <div class="tag">NIMA UCHUN BIZ?</div>
-   <h2>Natija uchun ishlaymiz. <span class="gold">Ishonch uchun yashaymiz.</span></h2>
-   <p>Bizning maqsadimiz — mijozlarga sifatli xizmat ko‘rsatish, ularning vaqtini tejash va biznes maqsadlariga erishishiga yordam berish.</p>
-   <div class="features">
-    <div class="feature"><span class="check">✓</span> Har bir mijozga individual yondashuv</div>
-    <div class="feature"><span class="check">✓</span> Shaffof narxlar va kelishilgan muddat</div>
-    <div class="feature"><span class="check">✓</span> Sifat nazorati va doimiy aloqa</div>
-    <div class="feature"><span class="check">✓</span> Natijaga yo‘naltirilgan xizmat</div>
-   </div>
-  </div>
- </div>
-</section>
+<section id="products">
 
-<section id="prices">
- <div class="container">
-  <div class="section-head reveal">
-   <div class="tag">NARXLAR</div>
-   <h2>O‘zingizga mos <span class="gold">tarifni tanlang</span></h2>
-   <p>Quyidagi tariflar namunaviy. Haqiqiy narxlarni o‘z xizmatingizga moslang.</p>
-  </div>
-  <div class="pricing-grid">
-   <div class="price-card reveal">
-    <h3>START</h3>
-    <p>Kichik buyurtmalar uchun</p>
-    <div class="price">150 000 <small>so‘mdan</small></div>
-    <ul>
-     <li>Asosiy xizmat</li>
-     <li>Maslahat</li>
-     <li>Tezkor aloqa</li>
-     <li>Natijani topshirish</li>
-    </ul>
-    <a class="btn btn-outline" href="#contact">Tanlash</a>
-   </div>
-   <div class="price-card popular reveal">
-    <div class="popular-label">TAVSIYA ETILADI</div>
-    <h3>BUSINESS</h3>
-    <p>Rivojlanayotgan biznes uchun</p>
-    <div class="price">450 000 <small>so‘mdan</small></div>
-    <ul>
-     <li>Kengaytirilgan xizmat</li>
-     <li>Individual yondashuv</li>
-     <li>Ustuvor xizmat</li>
-     <li>Qo‘shimcha maslahat</li>
-    </ul>
-    <a class="btn" href="#contact">Tanlash</a>
-   </div>
-   <div class="price-card reveal">
-    <h3>PREMIUM</h3>
-    <p>Katta loyihalar uchun</p>
-    <div class="price">900 000 <small>so‘mdan</small></div>
-    <ul>
-     <li>To‘liq xizmat paketi</li>
-     <li>Shaxsiy menejer</li>
-     <li>Ustuvor bajarish</li>
-     <li>Doimiy qo‘llab-quvvatlash</li>
-    </ul>
-    <a class="btn btn-outline" href="#contact">Tanlash</a>
-   </div>
-  </div>
- </div>
-</section>
+    <h2>MAHSULOTLARIMIZ</h2>
 
-<section>
- <div class="container">
-  <div class="section-head reveal">
-   <div class="tag">ISH JARAYONI</div>
-   <h2>Buyurtma berish <span class="gold">juda oson</span></h2>
-  </div>
-  <div class="steps">
-   <div class="step reveal"><div class="step-number">01</div><h3>Ariza qoldiring</h3><p>Formani to‘ldiring va bizga murojaat qiling.</p></div>
-   <div class="step reveal"><div class="step-number">02</div><h3>Kelishib olamiz</h3><p>Talablaringizni muhokama qilib, narx va muddatni belgilaymiz.</p></div>
-   <div class="step reveal"><div class="step-number">03</div><h3>Natijani oling</h3><p>Kelishilgan xizmatni sifatli tarzda qabul qilib oling.</p></div>
-  </div>
- </div>
-</section>
+    <div class="products">
 
-<section id="reviews">
- <div class="container">
-  <div class="section-head reveal">
-   <div class="tag">MIJOZLAR FIKRI</div>
-   <h2>Mijozlarimiz <span class="gold">nima deydi?</span></h2>
-   <p>Quyidagi namuna fikrlarni faqat haqiqiy mijozlar izohlari bilan almashtiring.</p>
-  </div>
-  <div class="testimonial-grid">
-   <div class="review reveal"><div class="stars">★★★★★</div><p>“Xizmat juda yaxshi tashkil qilingan. Aloqa tez va tushunarli bo‘ldi.”</p><strong>Namuna mijoz</strong><small>Mijoz fikri</small></div>
-   <div class="review reveal"><div class="stars">★★★★★</div><p>“Ish sifati va yondashuv menga yoqdi. Hamkorlikdan mamnunman.”</p><strong>Namuna mijoz</strong><small>Mijoz fikri</small></div>
-   <div class="review reveal"><div class="stars">★★★★★</div><p>“Buyurtma bo‘yicha barcha savollarimga javob oldim. Rahmat!”</p><strong>Namuna mijoz</strong><small>Mijoz fikri</small></div>
-  </div>
- </div>
-</section>
+        <div class="card">
+            <h3>M100</h3>
+            <p>Tayyorgarlik qatlami va to'shama uchun</p>
+        </div>
 
-<section>
- <div class="container">
-  <div class="section-head reveal">
-   <div class="tag">SAVOL-JAVOB</div>
-   <h2>Ko‘p beriladigan <span class="gold">savollar</span></h2>
-  </div>
-  <div class="faq">
-   <div class="faq-item"><button class="faq-question">Buyurtma qanday beriladi? <span class="plus">+</span></button><div class="faq-answer">Aloqa formasini to‘ldiring. Siz bilan bog‘lanib, barcha tafsilotlarni kelishib olamiz.</div></div>
-   <div class="faq-item"><button class="faq-question">Xizmat narxi qancha? <span class="plus">+</span></button><div class="faq-answer">Narx xizmat turi, murakkabligi va hajmiga qarab belgilanadi.</div></div>
-   <div class="faq-item"><button class="faq-question">Ish qancha vaqtda bajariladi? <span class="plus">+</span></button><div class="faq-answer">Bajarish muddati buyurtma tafsilotlari kelishilgandan keyin belgilanadi.</div></div>
-   <div class="faq-item"><button class="faq-question">Qanday bog‘lanish mumkin? <span class="plus">+</span></button><div class="faq-answer">Saytdagi buyurtma formasidan foydalaning yoki telefon orqali murojaat qiling.</div></div>
-  </div>
- </div>
-</section>
+        <div class="card">
+            <h3>M150</h3>
+            <p>Poydevor osti, yo'lak va maydonchalar uchun</p>
+        </div>
 
-<section id="contact">
- <div class="container">
-  <div class="contact-box reveal">
-   <div class="contact-info">
-    <div class="tag">BIZ BILAN BOG‘LANING</div>
-    <h2>G‘oyangizni <span class="gold">amalga oshiramiz.</span></h2>
-    <p>Buyurtmangizni qoldiring. Siz bilan bog‘lanamiz va eng yaxshi yechimni taklif qilamiz.</p>
-    <div class="contact-details">
-     <div>📞 <span id="phoneText">+998 90 033 66 52</span></div>
-     <div>✉️ proservice@example.com</div>
-     <div>📍 O‘zbekiston</div>
+        <div class="card">
+            <h3>M200</h3>
+            <p>Yengil poydevor va tekislash ishlari uchun</p>
+        </div>
+
+        <div class="card">
+            <h3>M250</h3>
+            <p>Poydevor, plita va devor qurilishi uchun</p>
+        </div>
+
+        <div class="card">
+            <h3>M300</h3>
+            <p>Monolit poydevor va ustunlar uchun</p>
+        </div>
+
+        <div class="card">
+            <h3>M350</h3>
+            <p>Mustahkam konstruksiyalar uchun</p>
+        </div>
+
+        <div class="card">
+            <h3>M400</h3>
+            <p>Yuqori yuklamali konstruksiyalar uchun</p>
+        </div>
+
+        <div class="card">
+            <h3>M450</h3>
+            <p>Maxsus va o'ta mustahkam konstruksiyalar uchun</p>
+        </div>
+
     </div>
-   </div>
-   <form class="contact-form" id="orderForm">
-    <input id="name" type="text" placeholder="Ismingiz" required minlength="2">
-    <input id="phone" type="tel" placeholder="Telefon raqamingiz" required>
-    <select id="service" required>
-     <option value="">Xizmatni tanlang</option>
-     <option>Veb-sayt yaratish</option>
-     <option>Dizayn xizmatlari</option>
-     <option>SMM xizmatlari</option>
-     <option>Foto va video</option>
-     <option>Marketing</option>
-     <option>Konsultatsiya</option>
-     <option>Boshqa xizmat</option>
-    </select>
-    <textarea id="message" placeholder="Buyurtmangiz haqida qisqacha yozing..."></textarea>
-    <button class="btn" type="submit">Buyurtma yuborish ↗</button>
-    <small style="color:#9ba2b1;text-align:center">Tugmani bosganingizda WhatsApp ochiladi.</small>
-   </form>
-  </div>
- </div>
+
 </section>
-</main>
+
+<!-- LOYIHALARIMIZ -->
+
+<section id="projects">
+
+    <h2>LOYIHALARIMIZ</h2>
+
+    <div class="projects">
+
+        <div class="project-card">
+
+            <img
+            src="/photo_2026-12-26_21-23-35.jpg"
+            alt="Beton quyish jarayoni">
+
+            <h3>Beton quyish jarayoni</h3>
+
+            <p>
+                Qurilish maydonida beton quyish ishlari.
+            </p>
+
+        </div>
+
+        <div class="project-card">
+
+            <img
+            src="/photo_2026-12-26_21-23-39.jpg"
+            alt="Beton qurilish ishlari">
+
+            <h3>Beton qurilish ishlari</h3>
+
+            <p>
+                Maxsus texnikalar yordamida beton ishlari.
+            </p>
+
+        </div>
+
+        <div class="project-card">
+
+            <img
+            src="/Строительная площадка BESTONE BETON на закате.png"
+            alt="Qurilish maydonida beton">
+
+            <h3>Yirik qurilish loyihalari</h3>
+
+            <p>
+                Katta obyektlarda beton quyish va qurilish ishlari.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- AFZALLIKLAR -->
+
+<section id="advantages">
+
+    <h2>BIZNING AFZALLIKLARIMIZ</h2>
+
+    <div class="advantages">
+
+        <div class="advantage">
+            <h3>SIFAT</h3>
+            <p>Sifatli beton mahsulotlari.</p>
+        </div>
+
+        <div class="advantage">
+            <h3>ISHONCH</h3>
+            <p>Mijozlarga ishonchli xizmat.</p>
+        </div>
+
+        <div class="advantage">
+            <h3>YETKAZIB BERISH</h3>
+            <p>Betonni manzilga yetkazish xizmati.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- BIZ HAQIMIZDA -->
+
+<section class="about" id="about">
+
+    <h2>BIZ HAQIMIZDA</h2>
+
+    <p>
+        BESTONE BETON — beton ishlab chiqarish va yetkazib
+        berish yo'nalishida faoliyat yurituvchi korxona.
+        Biz mijozlarimizga sifatli mahsulot, ishonchli xizmat
+        va qulay hamkorlik taklif qilamiz.
+        Biz bilan qurilishingiz yanada mustahkam!
+    </p>
+
+</section>
+
+<!-- ALOQA -->
+
+<section class="contact" id="contact">
+
+    <h2>BIZ BILAN BOG'LANING</h2>
+
+    <p>
+        <a class="phone" href="tel:+998994440330">
+            +998 99 444 03 30
+        </a>
+    </p>
+
+    <p>
+        <a class="phone" href="tel:+998909940503">
+            +998 90 994 05 03
+        </a>
+    </p>
+
+    <a class="btn" href="tel:+998994440330">
+        QO'NG'IROQ QILISH
+    </a>
+
+</section>
+
+<!-- FOOTER -->
 
 <footer>
- <div class="container footer-row">
-  <a class="logo" href="#">PRO<span>.</span>SERVICE</a>
-  <p>© <span id="year"></span> PRO SERVICE. Barcha huquqlar himoyalangan.</p>
-  <div class="socials">
-   <a id="telegramLink" href="#" target="_blank">Telegram ↗</a>
-   <a id="instagramLink" href="#" target="_blank">Instagram ↗</a>
-  </div>
- </div>
-</footer
 
-<div class="toast" id="toast">Ma'lumot tayyor!</div>
+    <p>© 2026 BESTONE BETON</p>
+    <p>Sifatli beton. Mustahkam kelajak!</p>
+    <p>Barcha huquqlar himoyalangan.</p>
 
-<script>
-// ===================================
-// SOZLAMALAR: O'Z MA'LUMOTLARINGIZNI YOZING
-// ===================================
+</footer>
 
-// Raqamni xalqaro formatda, + belgisiz yozing.
-const WHATSAPP_NUMBER = "90-033-66-52";
-const TELEGRAM_URL = "https://t.me/proservice_orders_bot";
-const TELEGRAM_WEB_APP_URL = "https://script.google.com/macros/s/AKfycbzhWpmeJQxmE6_aLv9L0Ht-JFMHqy2_auE1wQtNy0Fjp9VEQA3x9ErV0mEszxn1rXiQ/exec";
-const INSTAGRAM_URL = "https://instagram.com/USERNAME";
-// ===================================
-
-document.getElementById("year").textContent = new Date().getFullYear();
-
-document.getElementById("telegramLink").href = TELEGRAM_URL;
-document.getElementById("instagramLink").href = INSTAGRAM_URL;
-
-const menuBtn = document.getElementById("menuBtn");
-const navLinks = document.getElementById("navLinks");
-
-menuBtn.addEventListener("click",()=>{
- navLinks.classList.toggle("open");
- menuBtn.textContent = navLinks.classList.contains("open") ? "✕" : "☰";
-});
-
-navLinks.querySelectorAll("a").forEach(link=>{
- link.addEventListener("click",()=>{
-  navLinks.classList.remove("open");
-  menuBtn.textContent="☰";
- });
-});
-
-// FAQ
-document.querySelectorAll(".faq-question").forEach(button=>{
- button.addEventListener("click",()=>{
-  const item=button.parentElement;
-  item.classList.toggle("active");
- });
-});
-
-// Animatsiyalar
-const observer=new IntersectionObserver(entries=>{
- entries.forEach(entry=>{
-  if(entry.isIntersecting){
-   entry.target.classList.add("show");
-   observer.unobserve(entry.target);
-  }
- });
-},{threshold:.12});
-
-document.querySelectorAll(".reveal").forEach(el=>observer.observe(el));
-
-// Buyurtma formasini WhatsAppga ulash
-document.getElementById("orderForm").addEventListener("submit", function(e) {
-  e.preventDefault();
-
-  const name = document.getElementById("name").value.trim();
-  const phone = document.getElementById("phone").value.trim();
-  const service = document.getElementById("service").value;
-  const message = document.getElementById("message").value.trim();
-
-  if (name.length < 2 || phone.length < 7 || !service) {
-    alert("Iltimos, barcha kerakli ma'lumotlarni to'ldiring.");
-    return;
-  }
-
-  const text =
-    `Assalomu alaykum! PRO SERVICE saytidan yangi buyurtma.\n\n` +
-    `Ism: ${name}\n` +
-    `Telefon: ${phone}\n` +
-    `Xizmat: ${service}\n` +
-    `Izoh: ${message || "Izoh yo'q"}`;
-
-  const orderData = new URLSearchParams({
-    name: name,
-    phone: phone,
-    service: service,
-    message: message
-  });
-
-  fetch(TELEGRAM_WEB_APP_URL, {
-    method: "POST",
-    mode: "no-cors",
-    headers: {
-      "Content-Type": "application/x-www-form-urlencoded"
-    },
-    body: orderData.toString()
-  }).catch(error => console.error("Telegram xatosi:", error));
-
-  const url = "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(text);
-  window.open(url, "_blank");
-});
-
-</script>
 </body>
 </html>
-const WHATSAPP_NUMBER = "90-033-66-52";
-const TELEGRAM_URL = "https://t.me/USERNAME";
-const INSTAGRAM_URL = "https://instagram.com/USERNAME";
